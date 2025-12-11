@@ -16,7 +16,8 @@ Provide a lightweight, fully typed list of countries with:
 - display name (`name`)
 - emoji flag (`flag`)
 - international dialing code (`dialCode`)
-- optional phone number `maxLength` for validation
+- phone number `maxLength` for validation
+- phone number `minLength` for validation
 
 API (shape)
 Each item follows the `interface.Country` interface:
@@ -24,7 +25,8 @@ Each item follows the `interface.Country` interface:
 - `Code: string` — two-letter ISO country code
 - `flag: string` — emoji flag
 - `dialCode: string` — international dialing prefix (e.g. `+1`)
-- `maxLength?: number` — optional maximum national number length
+- `maxLength: number` — maximum national number length
+- `minLength: number` — minimum national number length
 
 Usage
 

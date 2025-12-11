@@ -9,7 +9,7 @@ How to contribute:
 
 Guidelines:
 - Keep changes to country entries minimal and factual (correct ISO code, dial code, flag, name).
-- Add `maxLength` only when verified.
+- Add `maxLength, minLength` only when verified.
 - Use a single commit per logical change and a descriptive PR title.
 
 Maintainers will:
