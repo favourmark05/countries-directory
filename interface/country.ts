@@ -3,5 +3,6 @@ export interface Country {
   Code: string
   flag: string
   dialCode: string
-  maxLength?: number
+  minLength: number
+  maxLength: number,
 }
